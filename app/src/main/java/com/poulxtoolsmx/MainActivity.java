@@ -1,4 +1,4 @@
-package com.poulxtoolsmx;
+package com.poulxtools.mx;
 
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
