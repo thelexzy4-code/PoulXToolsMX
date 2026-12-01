@@ -3,20 +3,115 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
-    android:padding="24dp">
+    android:background="#0D0A1F"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="PoulXTools\nMOBILE"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="● LIVE"
+            android:textColor="#A78BFA" />
+    </LinearLayout>
 
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="PoulXToolsMX"
-        android:textSize="28sp"
-        android:textStyle="bold" />
+        android:text="Mode browser: daftar aplikasi HP, RAM, dan penyimpanan hanya terbaca versi aplikasi Android (APK)."
+        android:textColor="#9C94C7"
+        android:textSize="12sp"
+        android:layout_marginTop="12dp" />
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:text="App berhasil jalan!" />
+        android:orientation="vertical"
+        android:background="#1E1840"
+        android:padding="16dp"
+        android:layout_marginTop="16dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome to PoulXTools"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monitor HP dan peluncur game dalam satu tempat."
+            android:textColor="#B8B0D8"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="14dp">
+
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="100dp" android:orientation="vertical" android:background="#1E1840" android:gravity="center" android:layout_marginEnd="6dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RAM" android:textColor="#FFFFFF" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:textColor="#FFFFFF" android:textSize="22sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="perlu APK" android:textColor="#888888" android:textSize="11sp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="100dp" android:orientation="vertical" android:background="#1E1840" android:gravity="center" android:layout_marginEnd="6dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Baterai" android:textColor="#FFFFFF" android:textStyle="bold" />
+            <TextView android:id="@+id/txtBaterai" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--%" android:textColor="#FFFFFF" android:textSize="22sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="baterai" android:textColor="#888888" android:textSize="11sp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="100dp" android:orientation="vertical" android:background="#1E1840" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Memori" android:textColor="#FFFFFF" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:textColor="#FFFFFF" android:textSize="22sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="perlu APK" android:textColor="#888888" android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1E1840"
+        android:padding="16dp"
+        android:layout_marginTop="14dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Game Cepat" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp" />
+        <TextView
+            android:id="@+id/btnTambah"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:background="#0D0A1F"
+            android:text="+\nTambah"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="#1E1840"
+        android:gravity="center">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Beranda" android:textColor="#FFFFFF" android:gravity="center" android:textStyle="bold" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Launcher" android:textColor="#9C94C7" android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Booster" android:textColor="#9C94C7" android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Info HP" android:textColor="#9C94C7" android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Setelan" android:textColor="#9C94C7" android:gravity="center" />
+    </LinearLayout>
 
 </LinearLayout>
